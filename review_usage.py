@@ -10,3 +10,8 @@ def average_review_minutes(durations):
 def longest_review_minutes(durations):
     """Return the longest completed review duration in minutes."""
     return max(durations, default=0.0)
+
+
+def shortest_review_minutes(durations):
+    """Return the shortest completed review duration in minutes."""
+    return min(durations, default=0.0)
