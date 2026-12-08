@@ -1,7 +1,9 @@
 """Estimate review usage across completed pull requests."""
 
 def average_review_minutes(durations):
-    """Return the average duration of all completed reviews in minutes."""
+    """Return the mean duration, or zero when no reviews have completed."""
+    if not durations:
+        return 0.0
     return sum(durations) / len(durations)
 
 
